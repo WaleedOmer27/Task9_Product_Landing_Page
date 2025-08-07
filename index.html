@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Landing Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar">
+    <div class="nav-content">
+      <img src="img/l1.png" alt="Logo">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#intro">Intro</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+    </div>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+  </nav>
+
+  <!-- Intro Section -->
+  <section class="intro" id="intro" data-aos="fade-up">
+    <img src="img/l2.png" alt="Product">
+    <h2>Time defines us but you can define time too!</h2>
+    <button class="cta-button">Learn More</button>
+  </section>
+  <button id="backToTop">Back To Top</button>
+
+  <!-- Feature Section -->
+  <section class="features" id="features">
+    <div class="feature" data-aos="fade-right">
+      <h3>Modern Design</h3>
+      <p>A beautiful and sleek design is ensured for all colors.</p>
+    </div>
+    <div class="feature" data-aos="fade-left">
+      <h3>Waterproof</h3>
+      <p>Avoid damage during all fun activities.</p>
+    </div>
+    <div class="feature" data-aos="fade-up">
+      <h3>State-of-the-art softwares</h3>
+      <p>High Tech apps along with the modern OS.</p>
+    </div>
+  </section>
+
+  <!-- Product Gallery -->
+  <section class="product-gallery" data-aos="fade-up">
+    <h2>Gallery</h2>
+    <div class="scroll-gallery">
+      <img src="img/pro1.jpg" alt="Product 1" />
+      <img src="img/pro2.jpg" alt="Product 2" />
+      <img src="img/pro3.jpg" alt="Product 3" />
+      <img src="img/pro4.jpg" alt="Product 4" />
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials" data-aos="fade-up">
+    <h2>What Our Buyers Say</h2>
+    <div class="testimonial-slider">
+      <div class="testimonial active">
+        <p>"These designs are amazing!"</p>
+        <h4>- Sarah K.</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Product fulfills all claims. Highly recommended."</p>
+        <h4>- James T.</h4>
+      </div>
+      <div class="testimonial">
+        <p>"I can even wear it to pool days!"</p>
+        <h4>- Emily R.</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="pricing" data-aos="fade-up">
+    <h2>Our Pricing</h2>
+    <div class="pricing-cards">
+      <div class="pricing-card">
+        <h3>Standard</h3>
+        <p>$199</p>
+        <ul>
+          <li>Basic Aluminum Design</li>
+          <li>1x Extra Strap</li>
+          <li>4 Premium Colors</li>
+        </ul>
+        <button>Buy Now!</button>
+      </div>
+      <div class="pricing-card">
+        <h3>Premium</h3>
+        <p>$499</p>
+        <ul>
+          <li>Gold Plated Body</li>
+          <li>1 Year Warranty</li>
+          <li>Exclusive Future Deals</li>
+        </ul>
+        <button>Buy Now!</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" data-aos="zoom-in" data-aos-delay="300">
+    <h2>Stay in Touch</h2>
+    <form class="subscribe-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <div class="contact-info">
+      <p>Email: waleedomer27@gmail.com</p>
+      <p>Phone: +923334821214</p>
+      <a href="https://github.com/WaleedOmer27" target="_blank" class="github-link">Visit our GitHub</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
